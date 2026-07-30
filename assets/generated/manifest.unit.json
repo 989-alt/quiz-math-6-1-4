@@ -3,7 +3,7 @@
  "batches": [
   "g6-1-4-workshop"
  ],
- "generated_at": "2026-07-30T14:14:11+00:00",
+ "generated_at": "2026-07-30T16:21:06+00:00",
  "style_anchors": [
   "B1_pixel_keyvisual.png",
   "B2_pixel_lineup.png"
@@ -313,42 +313,6 @@
    "qa": "pass"
   },
   {
-   "id": "hero_idle",
-   "file": "hero_idle_strip.png",
-   "kind": "strip",
-   "native": 44,
-   "frames": 4,
-   "frame_w": 36,
-   "frame_h": 48,
-   "baseline_y": 46,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "hero_death",
-   "file": "hero_death_strip.png",
-   "kind": "strip",
-   "native": 44,
-   "frames": 4,
-   "frame_w": 45,
-   "frame_h": 48,
-   "baseline_y": 46,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "hero_hurt",
-   "group": "hero_hurt",
-   "file": "hero_hurt.png",
-   "kind": "single",
-   "native": 44,
-   "frames": 1,
-   "frame_w": 45,
-   "frame_h": 48,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
    "id": "ground_tile",
    "file": "ground_tile.png",
    "kind": "image",
@@ -466,14 +430,50 @@
    "qa": "pass"
   },
   {
+   "id": "hero_idle",
+   "file": "hero_idle_strip.png",
+   "kind": "strip",
+   "native": 64,
+   "frames": 2,
+   "frame_w": 44,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
    "id": "hero_walk",
    "file": "hero_walk_strip.png",
    "kind": "strip",
-   "native": 44,
+   "native": 64,
+   "frames": 6,
+   "frame_w": 44,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "hero_death",
+   "file": "hero_death_strip.png",
+   "kind": "strip",
+   "native": 64,
    "frames": 4,
-   "frame_w": 37,
-   "frame_h": 48,
-   "baseline_y": 46,
+   "frame_w": 60,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "hero_hurt",
+   "group": "hero_hurt",
+   "file": "hero_hurt.png",
+   "kind": "single",
+   "native": 64,
+   "frames": 1,
+   "frame_w": 56,
+   "frame_h": 68,
    "attempts": 1,
    "qa": "pass"
   }
