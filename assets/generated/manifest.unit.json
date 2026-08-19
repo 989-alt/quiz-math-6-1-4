@@ -304,78 +304,6 @@
    "qa": "pass"
   },
   {
-   "id": "deco_easel",
-   "group": "deco_easel",
-   "file": "deco_easel.png",
-   "kind": "single",
-   "native": 56,
-   "frames": 1,
-   "frame_w": 36,
-   "frame_h": 60,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_paintcanpile",
-   "group": "deco_paintcanpile",
-   "file": "deco_paintcanpile.png",
-   "kind": "single",
-   "native": 44,
-   "frames": 1,
-   "frame_w": 46,
-   "frame_h": 48,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_brushpot",
-   "group": "deco_brushpot",
-   "file": "deco_brushpot.png",
-   "kind": "single",
-   "native": 40,
-   "frames": 1,
-   "frame_w": 30,
-   "frame_h": 44,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_workbench",
-   "group": "deco_workbench",
-   "file": "deco_workbench.png",
-   "kind": "single",
-   "native": 52,
-   "frames": 1,
-   "frame_w": 56,
-   "frame_h": 49,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_scale",
-   "group": "deco_scale",
-   "file": "deco_scale.png",
-   "kind": "single",
-   "native": 44,
-   "frames": 1,
-   "frame_w": 48,
-   "frame_h": 42,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_waterpot",
-   "group": "deco_waterpot",
-   "file": "deco_waterpot.png",
-   "kind": "single",
-   "native": 48,
-   "frames": 1,
-   "frame_w": 52,
-   "frame_h": 51,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
    "id": "keyart_home",
    "file": "keyart_home.png",
    "kind": "image",
@@ -390,18 +318,6 @@
     "transparency",
     "alignment"
    ],
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_clothscrap",
-   "group": "deco_clothscrap",
-   "file": "deco_clothscrap.png",
-   "kind": "single",
-   "native": 40,
-   "frames": 1,
-   "frame_w": 44,
-   "frame_h": 32,
    "attempts": 1,
    "qa": "pass"
   },
@@ -450,22 +366,6 @@
    "frames": 1,
    "frame_w": 56,
    "frame_h": 68,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "mechanic_band",
-   "group": "mechanic_band",
-   "file": "mechanic_band.png",
-   "kind": "single",
-   "native": 128,
-   "frames": 1,
-   "frame_w": 132,
-   "frame_h": 17,
-   "qa_skip": [
-    "density",
-    "outline"
-   ],
    "attempts": 1,
    "qa": "pass"
   },
